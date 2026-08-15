@@ -1,0 +1,47 @@
+{
+  "name": "job-recommendation-ranking",
+  "version": 1,
+  "created": "2026-08-16 00:58:38",
+  "scoring": {
+    "formula": "final_match_score = 0.7 * max(cosine_similarity, 0) + 0.3 * skill_match_percentage / 100",
+    "semantic_weight": 0.7,
+    "skill_weight": 0.3,
+    "semantic_range": "[0, 1] = cosine similarity clipped at 0 (SBERT embeddings, models/corpus_embeddings.npy)",
+    "skill_range": "[0, 1] = |candidate skills & job skills| / |job skills| (0 for jobs with no detected skills)",
+    "skill_extraction": "extract_skills() over title_clean + description_clean using models/skill_dictionary.json"
+  },
+  "api": "recommend_jobs(candidate_profile, top_k=10) -> rank, job_id, title, company, location, semantic_similarity, skill_match_percentage, final_match_score, matched_skills, missing_skills",
+  "benchmark": {
+    "protocol": "pseudo / weakly-supervised (NOT real hiring data): title + experience level + top-20 high-IDF keywords (IDF>=4.0) per held-out posting; relevance = duplicate cluster",
+    "seed": 42,
+    "n_queries": 300,
+    "index": "full cleaned catalog (source postings remain in index - disclosed)",
+    "results": {
+      "A. SBERT only": {
+        "P5": 0.212,
+        "R5": 0.73278,
+        "MRR": 0.64356,
+        "NDCG5": 0.66363
+      },
+      "B. Skill only": {
+        "P5": 0.0,
+        "R5": 0.0,
+        "MRR": 0.0,
+        "NDCG5": 0.0
+      },
+      "C. Combined": {
+        "P5": 0.20733,
+        "R5": 0.71211,
+        "MRR": 0.62856,
+        "NDCG5": 0.64683
+      },
+      "TF-IDF (reference, Step 4)": {
+        "P5": 0.30067,
+        "R5": 0.98656,
+        "MRR": 0.95106,
+        "NDCG5": 0.96031
+      }
+    }
+  },
+  "disclaimer": "Recommendation scores blend semantic similarity with keyword-level skill overlap; they are ranking signals, NOT hiring decisions or guarantees of suitability."
+}

@@ -1,0 +1,803 @@
+{
+  "name": "technical-skill-dictionary",
+  "version": 1,
+  "created": "2026-08-16 00:55:20",
+  "n_skills": 117,
+  "source_text": "title_clean + description_clean",
+  "matching": "lowercased tokens matched against an alias set (exact tokens for single-letter and symbol skills: r, c++, c#, .net) plus a word-boundary regex for multi-word phrases; verb-guards for excel/react/spark; 'C' detected only in programming context",
+  "skills": {
+    "Python": {
+      "category": "language",
+      "aliases": [
+        "python",
+        "python2",
+        "python3"
+      ]
+    },
+    "SQL": {
+      "category": "language",
+      "aliases": [
+        "sql"
+      ]
+    },
+    "Java": {
+      "category": "language",
+      "aliases": [
+        "java"
+      ]
+    },
+    "JavaScript": {
+      "category": "language",
+      "aliases": [
+        "javascript"
+      ]
+    },
+    "TypeScript": {
+      "category": "language",
+      "aliases": [
+        "typescript"
+      ]
+    },
+    "C++": {
+      "category": "language",
+      "aliases": [
+        "c++"
+      ]
+    },
+    "C#": {
+      "category": "language",
+      "aliases": [
+        "c#"
+      ]
+    },
+    "C": {
+      "category": "language",
+      "aliases": [
+        "ansi c",
+        "c and c++",
+        "c language",
+        "c or c++",
+        "c programming",
+        "c/c++",
+        "embedded c"
+      ]
+    },
+    "R": {
+      "category": "language",
+      "aliases": [
+        "r"
+      ]
+    },
+    "Scala": {
+      "category": "language",
+      "aliases": [
+        "scala"
+      ]
+    },
+    "Go": {
+      "category": "language",
+      "aliases": [
+        "golang"
+      ]
+    },
+    "Ruby": {
+      "category": "language",
+      "aliases": [
+        "ruby"
+      ]
+    },
+    "PHP": {
+      "category": "language",
+      "aliases": [
+        "php"
+      ]
+    },
+    "Swift": {
+      "category": "language",
+      "aliases": [
+        "swift"
+      ]
+    },
+    "Kotlin": {
+      "category": "language",
+      "aliases": [
+        "kotlin"
+      ]
+    },
+    "Rust": {
+      "category": "language",
+      "aliases": [
+        "rust"
+      ]
+    },
+    "HTML": {
+      "category": "language",
+      "aliases": [
+        "html"
+      ]
+    },
+    "CSS": {
+      "category": "language",
+      "aliases": [
+        "css"
+      ]
+    },
+    "Bash/Shell": {
+      "category": "language",
+      "aliases": [
+        "bash",
+        "shell scripting",
+        "zsh"
+      ]
+    },
+    "SAS": {
+      "category": "data_science",
+      "aliases": [
+        "sas"
+      ]
+    },
+    "Machine Learning": {
+      "category": "data_science",
+      "aliases": [
+        "machine learning",
+        "ml"
+      ]
+    },
+    "Deep Learning": {
+      "category": "data_science",
+      "aliases": [
+        "deep learning"
+      ]
+    },
+    "NLP": {
+      "category": "data_science",
+      "aliases": [
+        "natural language processing",
+        "nlp"
+      ]
+    },
+    "Computer Vision": {
+      "category": "data_science",
+      "aliases": [
+        "computer vision"
+      ]
+    },
+    "LLM": {
+      "category": "data_science",
+      "aliases": [
+        "large language model",
+        "llm",
+        "llms"
+      ]
+    },
+    "Generative AI": {
+      "category": "data_science",
+      "aliases": [
+        "genai",
+        "generative ai"
+      ]
+    },
+    "RAG": {
+      "category": "data_science",
+      "aliases": [
+        "rag",
+        "retrieval augmented generation",
+        "retrieval-augmented generation"
+      ]
+    },
+    "LangChain": {
+      "category": "data_science",
+      "aliases": [
+        "langchain"
+      ]
+    },
+    "HuggingFace": {
+      "category": "data_science",
+      "aliases": [
+        "hugging face",
+        "huggingface"
+      ]
+    },
+    "OpenCV": {
+      "category": "data_science",
+      "aliases": [
+        "opencv"
+      ]
+    },
+    "Pandas": {
+      "category": "data_science",
+      "aliases": [
+        "pandas"
+      ]
+    },
+    "NumPy": {
+      "category": "data_science",
+      "aliases": [
+        "numpy"
+      ]
+    },
+    "scikit-learn": {
+      "category": "data_science",
+      "aliases": [
+        "scikit learn",
+        "scikit-learn",
+        "sklearn"
+      ]
+    },
+    "TensorFlow": {
+      "category": "data_science",
+      "aliases": [
+        "tensorflow"
+      ]
+    },
+    "PyTorch": {
+      "category": "data_science",
+      "aliases": [
+        "pytorch"
+      ]
+    },
+    "Keras": {
+      "category": "data_science",
+      "aliases": [
+        "keras"
+      ]
+    },
+    "XGBoost": {
+      "category": "data_science",
+      "aliases": [
+        "xgb",
+        "xgboost"
+      ]
+    },
+    "LightGBM": {
+      "category": "data_science",
+      "aliases": [
+        "lgbm",
+        "lightgbm"
+      ]
+    },
+    "Scipy": {
+      "category": "data_science",
+      "aliases": [
+        "scipy"
+      ]
+    },
+    "Matplotlib": {
+      "category": "data_science",
+      "aliases": [
+        "matplotlib"
+      ]
+    },
+    "Seaborn": {
+      "category": "data_science",
+      "aliases": [
+        "seaborn"
+      ]
+    },
+    "Jupyter": {
+      "category": "data_science",
+      "aliases": [
+        "jupyter"
+      ]
+    },
+    "Statistics": {
+      "category": "data_science",
+      "aliases": [
+        "statistical analysis",
+        "statistical modeling",
+        "statistics"
+      ]
+    },
+    "A/B Testing": {
+      "category": "data_science",
+      "aliases": [
+        "a/b",
+        "ab testing"
+      ]
+    },
+    "Hypothesis Testing": {
+      "category": "data_science",
+      "aliases": [
+        "hypothesis test",
+        "hypothesis testing"
+      ]
+    },
+    "Time Series": {
+      "category": "data_science",
+      "aliases": [
+        "time series"
+      ]
+    },
+    "Regression": {
+      "category": "data_science",
+      "aliases": [
+        "regression"
+      ]
+    },
+    "Classification": {
+      "category": "data_science",
+      "aliases": [
+        "classification"
+      ]
+    },
+    "Clustering": {
+      "category": "data_science",
+      "aliases": [
+        "clustering"
+      ]
+    },
+    "Recommendation Systems": {
+      "category": "data_science",
+      "aliases": [
+        "recommendation engine",
+        "recommendation system",
+        "recommender"
+      ]
+    },
+    "Spark": {
+      "category": "data_engineering",
+      "aliases": [
+        "apache spark",
+        "spark"
+      ]
+    },
+    "Hadoop": {
+      "category": "data_engineering",
+      "aliases": [
+        "hadoop"
+      ]
+    },
+    "Hive": {
+      "category": "data_engineering",
+      "aliases": [
+        "hive"
+      ]
+    },
+    "Kafka": {
+      "category": "data_engineering",
+      "aliases": [
+        "kafka"
+      ]
+    },
+    "Airflow": {
+      "category": "data_engineering",
+      "aliases": [
+        "airflow"
+      ]
+    },
+    "Flink": {
+      "category": "data_engineering",
+      "aliases": [
+        "flink"
+      ]
+    },
+    "dbt": {
+      "category": "data_engineering",
+      "aliases": [
+        "dbt"
+      ]
+    },
+    "ETL/ELT": {
+      "category": "data_engineering",
+      "aliases": [
+        "elt",
+        "etl",
+        "extract transform load",
+        "extract-transform-load"
+      ]
+    },
+    "Data Pipelines": {
+      "category": "data_engineering",
+      "aliases": [
+        "data pipeline",
+        "data pipelines"
+      ]
+    },
+    "Snowflake": {
+      "category": "data_engineering",
+      "aliases": [
+        "snowflake"
+      ]
+    },
+    "Databricks": {
+      "category": "data_engineering",
+      "aliases": [
+        "databricks"
+      ]
+    },
+    "Redshift": {
+      "category": "data_engineering",
+      "aliases": [
+        "redshift"
+      ]
+    },
+    "BigQuery": {
+      "category": "data_engineering",
+      "aliases": [
+        "bigquery"
+      ]
+    },
+    "MySQL": {
+      "category": "database",
+      "aliases": [
+        "mysql"
+      ]
+    },
+    "PostgreSQL": {
+      "category": "database",
+      "aliases": [
+        "postgres",
+        "postgresql"
+      ]
+    },
+    "MongoDB": {
+      "category": "database",
+      "aliases": [
+        "mongodb"
+      ]
+    },
+    "Redis": {
+      "category": "database",
+      "aliases": [
+        "redis"
+      ]
+    },
+    "Elasticsearch": {
+      "category": "database",
+      "aliases": [
+        "elastic search",
+        "elasticsearch"
+      ]
+    },
+    "NoSQL": {
+      "category": "database",
+      "aliases": [
+        "nosql"
+      ]
+    },
+    "SQL Server": {
+      "category": "database",
+      "aliases": [
+        "sql server"
+      ]
+    },
+    "Oracle": {
+      "category": "database",
+      "aliases": [
+        "oracle"
+      ]
+    },
+    "DynamoDB": {
+      "category": "database",
+      "aliases": [
+        "dynamodb"
+      ]
+    },
+    "Cassandra": {
+      "category": "database",
+      "aliases": [
+        "cassandra"
+      ]
+    },
+    "Neo4j": {
+      "category": "database",
+      "aliases": [
+        "neo4j"
+      ]
+    },
+    "AWS": {
+      "category": "cloud",
+      "aliases": [
+        "amazon web services",
+        "aws"
+      ]
+    },
+    "Azure": {
+      "category": "cloud",
+      "aliases": [
+        "azure",
+        "azure ml",
+        "microsoft azure"
+      ]
+    },
+    "GCP": {
+      "category": "cloud",
+      "aliases": [
+        "gcp",
+        "google cloud platform"
+      ]
+    },
+    "Serverless": {
+      "category": "cloud",
+      "aliases": [
+        "serverless"
+      ]
+    },
+    "SageMaker": {
+      "category": "cloud",
+      "aliases": [
+        "sagemaker"
+      ]
+    },
+    "Vertex AI": {
+      "category": "cloud",
+      "aliases": [
+        "vertex ai"
+      ]
+    },
+    "Docker": {
+      "category": "devops",
+      "aliases": [
+        "docker"
+      ]
+    },
+    "Kubernetes": {
+      "category": "devops",
+      "aliases": [
+        "k8s",
+        "kubernetes"
+      ]
+    },
+    "Terraform": {
+      "category": "devops",
+      "aliases": [
+        "terraform"
+      ]
+    },
+    "Ansible": {
+      "category": "devops",
+      "aliases": [
+        "ansible"
+      ]
+    },
+    "Jenkins": {
+      "category": "devops",
+      "aliases": [
+        "jenkins"
+      ]
+    },
+    "CI/CD": {
+      "category": "devops",
+      "aliases": [
+        "ci cd",
+        "ci/cd",
+        "continuous deployment",
+        "continuous integration"
+      ]
+    },
+    "Git": {
+      "category": "devops",
+      "aliases": [
+        "git"
+      ]
+    },
+    "GitHub": {
+      "category": "devops",
+      "aliases": [
+        "github"
+      ]
+    },
+    "GitLab": {
+      "category": "devops",
+      "aliases": [
+        "gitlab"
+      ]
+    },
+    "Jira": {
+      "category": "devops",
+      "aliases": [
+        "jira"
+      ]
+    },
+    "MLflow": {
+      "category": "devops",
+      "aliases": [
+        "mlflow"
+      ]
+    },
+    "Kubeflow": {
+      "category": "devops",
+      "aliases": [
+        "kubeflow"
+      ]
+    },
+    "Selenium": {
+      "category": "devops",
+      "aliases": [
+        "selenium"
+      ]
+    },
+    "Grafana": {
+      "category": "devops",
+      "aliases": [
+        "grafana"
+      ]
+    },
+    "Prometheus": {
+      "category": "devops",
+      "aliases": [
+        "prometheus"
+      ]
+    },
+    "Linux": {
+      "category": "devops",
+      "aliases": [
+        "linux"
+      ]
+    },
+    "Unix": {
+      "category": "devops",
+      "aliases": [
+        "unix"
+      ]
+    },
+    "Windows": {
+      "category": "devops",
+      "aliases": [
+        "windows"
+      ]
+    },
+    "macOS": {
+      "category": "devops",
+      "aliases": [
+        "macos"
+      ]
+    },
+    "Power BI": {
+      "category": "bi",
+      "aliases": [
+        "power bi",
+        "powerbi"
+      ]
+    },
+    "Tableau": {
+      "category": "bi",
+      "aliases": [
+        "tableau"
+      ]
+    },
+    "Excel": {
+      "category": "bi",
+      "aliases": [
+        "excel",
+        "microsoft excel"
+      ]
+    },
+    "Looker": {
+      "category": "bi",
+      "aliases": [
+        "looker"
+      ]
+    },
+    "Qlik": {
+      "category": "bi",
+      "aliases": [
+        "qlik"
+      ]
+    },
+    "MicroStrategy": {
+      "category": "bi",
+      "aliases": [
+        "microstrategy"
+      ]
+    },
+    "VBA": {
+      "category": "bi",
+      "aliases": [
+        "vba"
+      ]
+    },
+    "Google Analytics": {
+      "category": "bi",
+      "aliases": [
+        "google analytics"
+      ]
+    },
+    "React": {
+      "category": "web",
+      "aliases": [
+        "react",
+        "react js",
+        "react.js",
+        "reactjs"
+      ]
+    },
+    "Angular": {
+      "category": "web",
+      "aliases": [
+        "angular"
+      ]
+    },
+    "Vue": {
+      "category": "web",
+      "aliases": [
+        "vue",
+        "vue js",
+        "vue.js",
+        "vuejs"
+      ]
+    },
+    "Node.js": {
+      "category": "web",
+      "aliases": [
+        "node js",
+        "node.js",
+        "nodejs"
+      ]
+    },
+    "Django": {
+      "category": "web",
+      "aliases": [
+        "django"
+      ]
+    },
+    "Flask": {
+      "category": "web",
+      "aliases": [
+        "flask"
+      ]
+    },
+    "FastAPI": {
+      "category": "web",
+      "aliases": [
+        "fastapi"
+      ]
+    },
+    "Spring": {
+      "category": "web",
+      "aliases": [
+        "spring boot",
+        "spring framework"
+      ]
+    },
+    "Ruby on Rails": {
+      "category": "web",
+      "aliases": [
+        "rails",
+        "ruby on rails"
+      ]
+    },
+    ".NET": {
+      "category": "web",
+      "aliases": [
+        ".net",
+        "asp.net",
+        "dotnet"
+      ]
+    }
+  },
+  "corpus_stats": {
+    "n_jobs": 123699,
+    "jobs_with_skill": 36531,
+    "pct_jobs_with_skill": 29.53,
+    "avg_skills_per_job": 0.692,
+    "top_skills": {
+      "Excel": 15662,
+      "SQL": 4784,
+      "Python": 4277,
+      "Classification": 4025,
+      "Windows": 3227,
+      "AWS": 3020,
+      "Azure": 2701,
+      "Java": 2463,
+      "Statistics": 2347,
+      "Oracle": 2150,
+      "Machine Learning": 1907,
+      "JavaScript": 1742,
+      "CI/CD": 1724,
+      "Power BI": 1452,
+      "Linux": 1392,
+      "Jira": 1382,
+      "Tableau": 1150,
+      "React": 1116,
+      "HTML": 1076,
+      "R": 1052,
+      "Kubernetes": 1022,
+      "Git": 987,
+      "Docker": 982,
+      "GCP": 969,
+      "SQL Server": 925
+    }
+  },
+  "disclaimer": "Dictionary/regex extraction is heuristic and may miss context-dependent skills. Missing skills do not imply rejection; this is a job-fit / skill-gap analysis aid, not a hiring decision."
+}

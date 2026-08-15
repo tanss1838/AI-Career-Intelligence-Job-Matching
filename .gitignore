@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*_nbconvert_.* 
+.nb_checkpoints/
+profile_default/
+ipython_config.py
+
+# Data (large files are re-downloadable - see README)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Model artifacts (large binaries - saved in later steps)
+models/*
+!models/.gitkeep
+!models/*.json
+
+# Streamlit app (app.py is the tracked source)
+app/*
+!app/.gitkeep
+!app/app.py
+app/.streamlit/secrets.toml
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+precompute_*.txt
+
+# Secrets - NEVER commit credentials or API keys
+.env
+*.key
+kaggle.json
